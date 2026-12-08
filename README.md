@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pakistan Macroeconomic Indicators: Analysis and Forecasting using Python
 
 Course: Programming for AI (Lab) | Iqra University
@@ -15,3 +16,6 @@ Instructor: Mr. Shahid Mehmood
 - Pakistan Bureau of Statistics (PBS)
 
 *Note: Independent academic project; not affiliated with the data providers.*
+=======
+# pakistan-macro-ai-analysis
+>>>>>>> b46372af3ea036efb597375aba1783aca992bb50
